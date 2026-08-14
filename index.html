@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abhijit Awatare — Web Developer</title>
+  <meta name="description" content="Portfolio of Abhijit Awatare — MCA Student & Web Developer building modern, responsive websites with HTML, CSS, JavaScript and Bootstrap." />
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <!-- Fonts: Fraunces (display) + Manrope (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ==================================================
+       MOBILE TOP BAR (hidden on desktop)
+  ================================================== -->
+  <header class="mobile-header">
+    <a href="#home" class="mobile-logo nav-link-item" data-section="home" data-testid="mobile-logo">ABHIJIT<span class="dot">.</span></a>
+    <button class="hamburger" id="hamburgerBtn" aria-label="Open menu" data-testid="hamburger-button">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- ==================================================
+       MOBILE MENU OVERLAY
+  ================================================== -->
+  <div class="mobile-menu" id="mobileMenu" data-testid="mobile-menu">
+    <nav class="mobile-menu-nav">
+      <a href="#home" class="mobile-nav-link nav-link-item" data-section="home" data-testid="mobile-nav-home"><em>01</em>Home</a>
+      <a href="#about" class="mobile-nav-link nav-link-item" data-section="about" data-testid="mobile-nav-about"><em>02</em>About</a>
+      <a href="#skills" class="mobile-nav-link nav-link-item" data-section="skills" data-testid="mobile-nav-skills"><em>03</em>Skills</a>
+      <a href="#projects" class="mobile-nav-link nav-link-item" data-section="projects" data-testid="mobile-nav-projects"><em>04</em>Projects</a>
+      <a href="#education" class="mobile-nav-link nav-link-item" data-section="education" data-testid="mobile-nav-education"><em>05</em>Education</a>
+      <a href="#experience" class="mobile-nav-link nav-link-item" data-section="experience" data-testid="mobile-nav-experience"><em>06</em>Experience</a>
+      <a href="#contact" class="mobile-nav-link nav-link-item" data-section="contact" data-testid="mobile-nav-contact"><em>07</em>Contact</a>
+    </nav>
+    <button class="theme-toggle theme-toggle-mobile" data-testid="theme-toggle-mobile" aria-label="Toggle dark mode">
+      <i class="bi bi-moon-stars"></i><span>Dark Mode</span>
+    </button>
+  </div>
+
+  <!-- ==================================================
+       DESKTOP SIDEBAR
+  ================================================== -->
+  <aside class="sidebar" data-testid="desktop-sidebar">
+    <a href="#home" class="sidebar-logo nav-link-item" data-section="home" data-testid="sidebar-logo">ABHIJIT AWATARE<span class="dot">.</span></a>
+    
+
+    <nav class="sidebar-nav">
+      <a href="#home" class="side-link nav-link-item active" data-section="home" data-testid="nav-home"><span class="num">01</span><span class="label">Home</span></a>
+      <a href="#about" class="side-link nav-link-item" data-section="about" data-testid="nav-about"><span class="num">02</span><span class="label">About</span></a>
+      <a href="#skills" class="side-link nav-link-item" data-section="skills" data-testid="nav-skills"><span class="num">03</span><span class="label">Skills</span></a>
+      <a href="#projects" class="side-link nav-link-item" data-section="projects" data-testid="nav-projects"><span class="num">04</span><span class="label">Projects</span></a>
+      <a href="#education" class="side-link nav-link-item" data-section="education" data-testid="nav-education"><span class="num">05</span><span class="label">Education</span></a>
+      <a href="#experience" class="side-link nav-link-item" data-section="experience" data-testid="nav-experience"><span class="num">06</span><span class="label">Experience</span></a>
+      <a href="#contact" class="side-link nav-link-item" data-section="contact" data-testid="nav-contact"><span class="num">07</span><span class="label">Contact</span></a>
+    </nav>
+
+    <button class="theme-toggle" data-testid="theme-toggle-desktop" aria-label="Toggle dark mode">
+      <i class="bi bi-moon-stars"></i><span>Dark Mode</span>
+    </button>
+  </aside>
+
+  <!-- ==================================================
+       MAIN CONTENT
+  ================================================== -->
+  <main class="main-content">
+
+    <!-- Let's Connect (top right) -->
+    <a href="#contact" class="connect-btn nav-link-item" data-section="contact" data-testid="lets-connect-btn">Let's Connect <i class="bi bi-arrow-up-right"></i></a>
+
+    <!-- ============ HERO ============ -->
+    <section id="home" class="hero section-pad">
+      <div class="container-fluid px-0">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-7">
+            <!-- <p class="hero-hello reveal-hero" style="--d:.1s">Namaste! 🙏 I'm</p> -->
+            <h1 class="hero-name">
+              <span class="line-mask"><span style="--d:.18s">Abhijit</span></span>
+              <span class="line-mask"><span style="--d:.32s">Awatare<span class="dot">.</span></span></span>
+            </h1>
+            <p class="hero-sub reveal-hero" style="--d:.5s">MCA Student <span class="sep">•</span> Web Developer</p>
+            <p class="hero-desc reveal-hero" style="--d:.62s">
+              I build modern, responsive and user-friendly websites using HTML, CSS, JavaScript and Bootstrap.
+              I enjoy turning ideas into clean, interactive and practical web experiences.
+            </p>
+            <div class="hero-actions reveal-hero" style="--d:.74s">
+              <a href="#projects" class="btn-primary-custom nav-link-item" data-section="projects" data-testid="view-my-work-btn">View My Work <i class="bi bi-arrow-right"></i></a>
+              <a href="assets/resume/Abhijit_Awatare_Resume.pdf" class="btn-outline-custom" data-link="resume" download data-testid="download-resume-btn">Download Resume <i class="bi bi-download"></i></a>
+            </div>
+            <div class="hero-socials reveal-hero" style="--d:.86s">
+              <span class="follow-text">Follow me</span>
+              <a href="#" data-link="github" target="_blank" rel="noopener" aria-label="GitHub" data-testid="hero-social-github"><i class="bi bi-github"></i></a>
+              <a href="#" data-link="linkedin" target="_blank" rel="noopener" aria-label="LinkedIn" data-testid="hero-social-linkedin"><i class="bi bi-linkedin"></i></a>
+              <!-- <a href="#" data-link="instagram" target="_blank" rel="noopener" aria-label="Instagram" data-testid="hero-social-instagram"><i class="bi bi-instagram"></i></a> -->
+              <a href="#" data-link="email" aria-label="Email" data-testid="hero-social-email"><i class="bi bi-envelope"></i></a>
+            </div>
+          </div>
+          <div class="col-lg-5">
+            <div class="hero-photo-wrap reveal-hero" style="--d:.45s">
+              <div class="hero-photo-frame">
+                <!-- Replace assets/images/profile.png with your own photo -->
+                <img src="CV pic.jpeg" alt="Abhijit Awatare — Web Developer" id="heroPhoto" data-testid="hero-profile-photo" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EDITORIAL MARQUEE ============ -->
+     <!-- <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Web Developer <i>✦</i> MCA Student <i>✦</i> HTML <i>✦</i> CSS <i>✦</i> JavaScript <i>✦</i> Bootstrap <i>✦</i> Responsive Design <i>✦</i> Clean Code <i>✦</i>&nbsp;</span>
+        <span>Web Developer <i>✦</i> MCA Student <i>✦</i> HTML <i>✦</i> CSS <i>✦</i> JavaScript <i>✦</i> Bootstrap <i>✦</i> Responsive Design <i>✦</i> Clean Code <i>✦</i>&nbsp;</span>
+      </div>
+    </div> -->
+
+    <!-- ============ ABOUT ============ -->
+    <section id="about" class="section-pad">
+      <div class="container-fluid px-0">
+        <div class="chapter reveal">
+          <span class="chapter-num">01</span>
+          <span class="chapter-title">ABOUT ME</span>
+        </div>
+        <h2 class="section-heading reveal">
+          Curious by nature.<br />Developer by choice.<br /><span class="accent">Focused on impact.</span>
+        </h2>
+        <p class="section-text reveal" style="max-width:640px">
+          I am currently pursuing my MCA and focusing on Web Development. I enjoy creating responsive
+          websites, interactive interfaces and real-world web projects.
+        </p>
+
+        <div class="row g-3 g-md-4 mt-4">
+          <div class="col-6 col-lg-3 reveal">
+            <div class="stat-card" data-testid="stat-projects"><span class="stat-num">07<i>+</i></span><span class="stat-label">Projects</span></div>
+          </div>
+          <div class="col-6 col-lg-3 reveal">
+            <div class="stat-card" data-testid="stat-technologies"><span class="stat-num">10<i>+</i></span><span class="stat-label">Technologies</span></div>
+          </div>
+          <div class="col-6 col-lg-3 reveal">
+            <div class="stat-card" data-testid="stat-internship"><span class="stat-num">01<i>+</i></span><span class="stat-label">Internship Experience</span></div>
+          </div>
+          <div class="col-6 col-lg-3 reveal">
+            <div class="stat-card" data-testid="stat-learning"><span class="stat-num">∞</span><span class="stat-label">Learning Continues</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section id="skills" class="section-pad">
+      <div class="container-fluid px-0">
+        <div class="chapter reveal">
+          <span class="chapter-num">02</span>
+          <span class="chapter-title">MY SKILLS</span>
+        </div>
+        <h2 class="section-heading reveal">Tools of the trade<span class="accent">.</span></h2>
+
+        <div class="row g-3 g-md-4 mt-3">
+          <div class="col-md-6 reveal">
+            <div class="skill-card" data-testid="skill-card-frontend">
+              <div class="skill-card-head"><i class="bi bi-window-sidebar"></i><h3>Frontend</h3></div>
+              <div class="skill-chips">
+                <span><i class="bi bi-filetype-html"></i>HTML5</span>
+                <span><i class="bi bi-filetype-css"></i>CSS3</span>
+                <span><i class="bi bi-filetype-js"></i>JavaScript</span>
+                <span><i class="bi bi-bootstrap"></i>Bootstrap</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 reveal">
+            <div class="skill-card" data-testid="skill-card-programming">
+              <div class="skill-card-head"><i class="bi bi-code-slash"></i><h3>Programming</h3></div>
+              <div class="skill-chips">
+                <span><i class="bi bi-filetype-js"></i>JavaScript</span>
+                <span><i class="bi bi-cup-hot"></i>Java</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 reveal">
+            <div class="skill-card" data-testid="skill-card-database">
+              <div class="skill-card-head"><i class="bi bi-database"></i><h3>Database</h3></div>
+              <div class="skill-chips">
+                <span><i class="bi bi-filetype-sql"></i>SQL</span>
+                <span><i class="bi bi-database-fill"></i>MySQL</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 reveal">
+            <div class="skill-card" data-testid="skill-card-tools">
+              <div class="skill-card-head"><i class="bi bi-tools"></i><h3>Tools</h3></div>
+              <div class="skill-chips">
+                <span><i class="bi bi-git"></i>Git</span>
+                <span><i class="bi bi-github"></i>GitHub</span>
+                <span><i class="bi bi-code-square"></i>VS Code</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section id="projects" class="section-pad">
+      <div class="container-fluid px-0">
+        <div class="chapter reveal">
+          <span class="chapter-num">03</span>
+          <span class="chapter-title">FEATURED PROJECTS</span>
+        </div>
+        <h2 class="section-heading reveal">Selected work<span class="accent">.</span></h2>
+
+        <div class="row g-4 mt-3" id="projectsGrid">
+
+          <!-- PROJECT 1 — VENTRO -->
+          <div class="col-md-6 reveal">
+            <article class="project-card" data-testid="project-card-ventro">
+              <div class="project-img-wrap">
+                <img src="VENTRO.png" alt="VENTRO — E-commerce Website" loading="lazy" />
+                <span class="project-num">01</span>
+              </div>
+              <div class="project-body">
+                <span class="project-cat">E-commerce Website</span>
+                <h3 class="project-name">VENTRO</h3>
+                <p class="project-desc">A modern premium e-commerce website with product browsing, product cards, shopping interface and responsive design.</p>
+                <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Bootstrap</span></div>
+                <div class="project-actions">
+                  <a href="#" data-link="ventro.liveDemo" target="_blank" rel="noopener" class="project-btn primary" data-testid="ventro-live-demo">Live Demo <i class="bi bi-arrow-up-right"></i></a>
+                  <a href="#" data-link="ventro.github" target="_blank" rel="noopener" class="project-btn ghost" data-testid="ventro-github">GitHub <i class="bi bi-arrow-up-right"></i></a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+           <!-- PROJECT 2 — Bite & Brew   -->
+          <div class="col-md-6 reveal">
+            <article class="project-card" data-testid="project-card-Bite-Brew-cafe-website">
+              <div class="project-img-wrap">
+                <img src="cafe.png" alt=" Bite & Brew — Cafe Website" loading="lazy" />
+                <span class="project-num">02</span>
+              </div>
+              <div class="project-body">
+                <span class="project-cat">Cafe Website</span>
+                <h3 class="project-name"> Bite & Brew </h3>
+                <p class="project-desc">A modern responsive cafe website with premium UI, menu section, attractive cards and interactive elements.</p>
+                <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                <div class="project-actions">
+                  <a href="#" data-link="Bite Brew cafe website.liveDemo" target="_blank" rel="noopener" class="project-btn primary" data-testid="caffeine-hub-live-demo">Live Demo <i class="bi bi-arrow-up-right"></i></a>
+                  <a href="#" data-link="Bite Brew cafe website.github" target="_blank" rel="noopener" class="project-btn ghost" data-testid="caffeine-hub-github">GitHub <i class="bi bi-arrow-up-right"></i></a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          
+          
+          <!-- PROJECT 3 — Digital Clock -->
+          <div class="col-md-6 reveal">
+            <article class="project-card" data-testid="project-card-digital-clock">
+              <div class="project-img-wrap">
+                <img src="DIGITAL CLOCK.png" alt="Digital Clock — JavaScript Web App" loading="lazy" />
+                <span class="project-num">03</span>
+              </div>
+              <div class="project-body">
+                <span class="project-cat">JavaScript Web App</span>
+                <h3 class="project-name">Digital Clock</h3>
+                <p class="project-desc">A premium responsive digital clock displaying real-time time, date and useful information.</p>
+                <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                <div class="project-actions">
+                  <a href="#" data-link="digitalClock.liveDemo" target="_blank" rel="noopener" class="project-btn primary" data-testid="digital-clock-live-demo">Live Demo <i class="bi bi-arrow-up-right"></i></a>
+                  <a href="#" data-link="digitalClock.github" target="_blank" rel="noopener" class="project-btn ghost" data-testid="digital-clock-github">GitHub <i class="bi bi-arrow-up-right"></i></a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+             <!-- PROJECT 4 — Personal Portfolio  -->
+          <div class="col-md-6 reveal">
+            <article class="project-card" data-testid="project-card-portfolio">
+              <div class="project-img-wrap">
+                <img src="portfolio.png" alt="Personal Portfolio — Portfolio Website" loading="lazy" />
+                <span class="project-num">04</span>
+              </div>
+              <div class="project-body">
+                <span class="project-cat">Portfolio Website</span>
+                <h3 class="project-name">Personal Portfolio</h3>
+                <p class="project-desc">A fully responsive personal portfolio showcasing my skills, projects, education and experience.</p>
+                <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Bootstrap</span></div>
+                <div class="project-actions">
+                  <a href="#" data-link="portfolio.liveDemo" target="_blank" rel="noopener" class="project-btn primary" data-testid="portfolio-live-demo">Live Demo <i class="bi bi-arrow-up-right"></i></a>
+                  <a href="#" data-link="portfolio.github" target="_blank" rel="noopener" class="project-btn ghost" data-testid="portfolio-github">GitHub <i class="bi bi-arrow-up-right"></i></a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+        
+         <!-- PROJECT 5 — Abhi Shop  (hidden until View All)-->
+          <div class="col-md-6 reveal project-extra d-none">
+            <article class="project-card" data-testid="project-card-abhi-shop">
+              <div class="project-img-wrap">
+                <img src="ABHI SHOP.png" alt="Abhi Shop — E-commerce Website" loading="lazy" />
+                <span class="project-num">05</span>
+              </div>
+              <div class="project-body">
+                <span class="project-cat">E-commerce Website</span>
+                <h3 class="project-name">Abhi Shop</h3>
+                <p class="project-desc">A modern shopping website with premium product cards, navigation, responsive layout and interactive UI.</p>
+                <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Bootstrap</span></div>
+                <div class="project-actions">
+                  <a href="#" data-link="abhiShop.liveDemo" target="_blank" rel="noopener" class="project-btn primary" data-testid="abhi-shop-live-demo">Live Demo <i class="bi bi-arrow-up-right"></i></a>
+                  <a href="#" data-link="abhiShop.github" target="_blank" rel="noopener" class="project-btn ghost" data-testid="abhi-shop-github">GitHub <i class="bi bi-arrow-up-right"></i></a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- PROJECT 6 — Tic Tac Toe (hidden until View All) -->
+          <div class="col-md-6 reveal project-extra d-none">
+            <article class="project-card" data-testid="project-card-tic-tac-toe">
+              <div class="project-img-wrap">
+                <img src="GAME.png" alt="Tic Tac Toe — JavaScript Game" loading="lazy" />
+                <span class="project-num">06</span>
+              </div>
+              <div class="project-body">
+                <span class="project-cat">Game</span>
+                <h3 class="project-name">Tic Tac Toe</h3>
+                <p class="project-desc">An interactive Tic Tac Toe game with player turns, winning conditions, game logic and restart functionality.</p>
+                <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                <div class="project-actions">
+                  <a href="#" data-link="ticTacToe.liveDemo" target="_blank" rel="noopener" class="project-btn primary" data-testid="tic-tac-toe-live-demo">Live Demo <i class="bi bi-arrow-up-right"></i></a>
+                  <a href="#" data-link="ticTacToe.github" target="_blank" rel="noopener" class="project-btn ghost" data-testid="tic-tac-toe-github">GitHub <i class="bi bi-arrow-up-right"></i></a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+        <!-- PROJECT 4 — Image Slider (hidden until View All)-->
+          <div class="col-md-6 reveal  project-extra d-none">
+            <article class="project-card" data-testid="project-card-image-slider">
+              <div class="project-img-wrap">
+                <img src="IMAGE SLIDER.png" alt="Image Slider — JavaScript Project" loading="lazy" />
+                <span class="project-num">07</span>
+              </div>
+              <div class="project-body">
+                <span class="project-cat">Image Slider Project</span>
+                <h3 class="project-name">Image Slider</h3>
+                <p class="project-desc">An interactive responsive image slider with smooth transitions and navigation controls.</p>
+                <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                <div class="project-actions">
+                  <a href="#" data-link="imageSlider.liveDemo" target="_blank" rel="noopener" class="project-btn primary" data-testid="image-slider-live-demo">Live Demo <i class="bi bi-arrow-up-right"></i></a>
+                  <a href="#" data-link="imageSlider.github" target="_blank" rel="noopener" class="project-btn ghost" data-testid="image-slider-github">GitHub <i class="bi bi-arrow-up-right"></i></a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+        </div>
+
+        <div class="text-center mt-5 reveal">
+          <button id="viewAllProjectsBtn" class="btn-outline-custom" data-testid="view-all-projects-btn">View All Projects <i class="bi bi-arrow-right"></i></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EDUCATION ============ -->
+    <section id="education" class="section-pad">
+      <div class="container-fluid px-0">
+        <div class="chapter reveal">
+          <span class="chapter-num">04</span>
+          <span class="chapter-title">EDUCATION</span>
+        </div>
+        <h2 class="section-heading reveal">The journey so far<span class="accent">.</span></h2>
+
+        <div class="timeline mt-5">
+          <!-- EDIT: college / university names below -->
+          <div class="timeline-item reveal" data-testid="education-mca">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <span class="timeline-year">2025 – Present</span>
+              <h3>MCA <span class="timeline-status">Final Year / Pursuing</span></h3>
+              <p>Master of Computer Applications — shri sant gadge baba college of engineering and technology,Bhusawal</p>
+            </div>
+          </div>
+          <div class="timeline-item reveal" data-testid="education-bca">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <span class="timeline-year">2023 – 2025</span>
+              <h3>BCA <span class="timeline-status">Completed</span></h3>
+              <p>Bachelor of Computer Applications — kavita bahinabai chaudhari university</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section id="experience" class="section-pad">
+      <div class="container-fluid px-0">
+        <div class="chapter reveal">
+          <span class="chapter-num">05</span>
+          <span class="chapter-title">EXPERIENCE</span>
+        </div>
+        <h2 class="section-heading reveal">Where I've worked<span class="accent">.</span></h2>
+
+        <div class="experience-card reveal mt-4" data-testid="experience-card">
+          <div class="exp-head">
+            <div>
+              <h3>Web Development Intern</h3>
+              <span class="exp-company">Seven Mentor Private Limited</span>
+            </div>
+            <span class="exp-badge"><i class="bi bi-briefcase"></i> Internship</span>
+          </div>
+          <ul class="exp-list">
+            <li><i class="bi bi-check2"></i>Worked on responsive web pages</li>
+            <li><i class="bi bi-check2"></i>Created frontend interfaces</li>
+            <li><i class="bi bi-check2"></i>Practiced HTML, CSS and JavaScript</li>
+            <li><i class="bi bi-check2"></i>Worked with Git and GitHub</li>
+            <li><i class="bi bi-check2"></i>Built practical web development projects</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="section-pad">
+      <div class="container-fluid px-0">
+        <div class="chapter reveal">
+          <span class="chapter-num">06</span>
+          <span class="chapter-title">LET'S WORK TOGETHER</span>
+        </div>
+        <h2 class="section-heading reveal">Have an idea?<br /><span class="accent">Let's build something amazing.</span></h2>
+        <p class="section-text reveal" style="max-width:560px">I'm open to opportunities, collaborations and interesting web development projects.</p>
+
+        <div class="row g-4 mt-4">
+          <div class="col-lg-5 reveal">
+            <div class="contact-detail-cards">
+              <a href="#" data-link="email" class="contact-detail-card" data-testid="contact-detail-email">
+                <i class="bi bi-envelope"></i>
+                <div><span>Email</span><strong>Drop me a line</strong></div>
+                <i class="bi bi-arrow-up-right arrow"></i>
+              </a>
+              <a href="#" data-link="linkedin" target="_blank" rel="noopener" class="contact-detail-card" data-testid="contact-detail-linkedin">
+                <i class="bi bi-linkedin"></i>
+                <div><span>LinkedIn</span><strong>Let's connect</strong></div>
+                <i class="bi bi-arrow-up-right arrow"></i>
+              </a>
+              <a href="#" data-link="github" target="_blank" rel="noopener" class="contact-detail-card" data-testid="contact-detail-github">
+                <i class="bi bi-github"></i>
+                <div><span>GitHub</span><strong>See my code</strong></div>
+                <i class="bi bi-arrow-up-right arrow"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="col-lg-7 reveal">
+            <form id="contactForm" class="contact-form" novalidate data-testid="contact-form">
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label for="formName">Name</label>
+                  <input type="text" id="formName" name="name" placeholder="Your name" data-testid="contact-name-input" />
+                  <small class="field-error" data-testid="error-name">Please enter your name.</small>
+                </div>
+                <div class="col-md-6">
+                  <label for="formEmail">Email</label>
+                  <input type="email" id="formEmail" name="email" placeholder="you@example.com" data-testid="contact-email-input" />
+                  <small class="field-error" data-testid="error-email">Please enter a valid email.</small>
+                </div>
+                <div class="col-12">
+                  <label for="formSubject">Subject</label>
+                  <input type="text" id="formSubject" name="subject" placeholder="What's this about?" data-testid="contact-subject-input" />
+                  <small class="field-error" data-testid="error-subject">Please enter a subject.</small>
+                </div>
+                <div class="col-12">
+                  <label for="formMessage">Message</label>
+                  <textarea id="formMessage" name="message" rows="5" placeholder="Tell me about your idea..." data-testid="contact-message-input"></textarea>
+                  <small class="field-error" data-testid="error-message">Please enter a message.</small>
+                </div>
+                <div class="col-12">
+                  <button type="submit" class="btn-primary-custom w-100 justify-content-center" id="sendMessageBtn" data-testid="send-message-btn">
+                    Send Message <i class="bi bi-send"></i>
+                  </button>
+                  <p class="form-status" id="formStatus" data-testid="form-status" role="status"></p>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="footer">
+      <div class="footer-inner">
+        <a href="#home" class="footer-logo nav-link-item" data-section="home" data-testid="footer-logo">ABHIJIT AWATARE<span class="dot">.</span></a>
+        <p class="footer-copy">© 2026 Abhijit Awatare</p>
+        <p class="footer-made">Built with Abhijit</p>
+        <div class="footer-socials">
+          <a href="#" data-link="github" target="_blank" rel="noopener" aria-label="GitHub" data-testid="footer-social-github"><i class="bi bi-github"></i></a>
+          <a href="#" data-link="linkedin" target="_blank" rel="noopener" aria-label="LinkedIn" data-testid="footer-social-linkedin"><i class="bi bi-linkedin"></i></a>
+          <a href="#" data-link="email" aria-label="Email" data-testid="footer-social-email"><i class="bi bi-envelope"></i></a>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <!-- ==================================================
+       AI ASSISTANT
+  ================================================== -->
+  <button class="ai-fab" id="aiFab" aria-label="Open AI Assistant" data-testid="ai-assistant-fab">
+    <i class="bi bi-stars"></i>
+  </button>
+
+  <div class="ai-panel" id="aiPanel" data-testid="ai-assistant-panel">
+    <div class="ai-header">
+      <div class="ai-avatar"><i class="bi bi-stars"></i></div>
+      <div>
+        <strong>Abhijit AI Assistant</strong>
+        <span class="ai-status"><i class="bi bi-circle-fill"></i> Online</span>
+      </div>
+      <button class="ai-close" id="aiClose" aria-label="Close assistant" data-testid="ai-assistant-close"><i class="bi bi-x-lg"></i></button>
+    </div>
+    <div class="ai-messages" id="aiMessages" data-testid="ai-messages">
+      <!-- Messages are added by script.js -->
+    </div>
+    <div class="ai-quick" id="aiQuick">
+      <button data-q="about" data-testid="ai-quick-about">About Abhijit</button>
+      <button data-q="skills" data-testid="ai-quick-skills">Skills</button>
+      <button data-q="projects" data-testid="ai-quick-projects">Projects</button>
+      <button data-q="education" data-testid="ai-quick-education">Education</button>
+      <button data-q="experience" data-testid="ai-quick-experience">Experience</button>
+      <button data-q="contact" data-testid="ai-quick-contact">Contact</button>
+    </div>
+    <form class="ai-input-row" id="aiForm" data-testid="ai-form">
+      <input type="text" id="aiInput" placeholder="Ask me anything..." autocomplete="off" data-testid="ai-input" />
+      <button type="submit" aria-label="Send message" data-testid="ai-send-btn"><i class="bi bi-send-fill"></i></button>
+    </form>
+  </div>
+
+  <!-- Back to top -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top" data-testid="back-to-top-btn">
+    <i class="bi bi-arrow-up"></i>
+  </button>
+
+  <!-- Small notice for placeholder links -->
+  <div class="link-notice" id="linkNotice" data-testid="link-notice">
+    This link isn't added yet
+     <!-- paste it in the LINKS section at the top of  -->
+     <!-- <strong>script.js</strong>. -->
+  </div>
+
+  <!-- Bootstrap 5 JS bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
