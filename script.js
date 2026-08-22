@@ -17,11 +17,11 @@ const links = {
     github:
         "https://github.com/dashboard",
 
-    instagram:
-        "PASTE_YOUR_INSTAGRAM_LINK_HERE",
+    // instagram:
+    //     "PASTE_YOUR_INSTAGRAM_LINK_HERE",
 
     email:
-        "abhijitawatare2@gmail.com",
+          "mailto:abhijitawatare2@gmail.com",
 
 
     // Resume
@@ -60,7 +60,7 @@ const links = {
 
   portfolio: {
         liveDemo:
-            "PASTE_PORTFOLIO_LIVE_DEMO_LINK_HERE",
+            "https://abhijit-aw.github.io/Abhijit-Portfolio/",
 
         github:
             "https://github.com/dashboard"
@@ -99,7 +99,7 @@ const links = {
 // ==========================================
 
 const formspreeURL =
-    "PASTE_YOUR_FORMSPREE_URL_HERE";
+    "https://formspree.io/f/xgawnavq";
 
 
 // ------------------------------------------
